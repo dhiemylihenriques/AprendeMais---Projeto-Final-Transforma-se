@@ -7,6 +7,13 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <section class="content-box" id="inicio">
+        <div class="inicio">
+            upar conteudo
+        </div>
+    </section>
+
     <section>
         <img src="img/logo-lateral.png" alt="livro-com-sol">
         <nav class="nav">
@@ -14,56 +21,129 @@
             <a href="#trilhas">Minhas Trilhas</a>
             <a href="#quizzes">Quizzes</a>
             <a href="#notas">Notas</a>
+        </nav>
     </section>
+
     <main>
-        <section id="trilhas"></section>
-        <h2>Minha Trilha</h2>
-        <p>Explore as matérias e encontre o que precisa.</p>
-    <button type="button" class="btn-pesquisa">Buscar aula ou assunto...</button>
-        <label for="disciplina"></label>
-        <select name="disciplina" id="op-disciplina">
-        <option value=""selectd>Todas as disciplina</option>
-        <option value="op1">Português</option>
-        <option value="op2">Matemática</option>
-        <option value="op3">História</option>
-        <option value="op4">Ciências</option>
-    </select>
-        <label for="nivel"></label>  
-        <select name="niveis" id="op-niveis">
-        <option value=""selectd>Todos os níveis</option>
-        <option value="basico">Básico</option>
-        <option value="intermediario">intermediário</option>
-        <option value="avancado">avançado</option>
-    </select>
-    <hr>
-    <select id="portugues"></select>
-        <img src="img/logo-portugues.jpg" alt="livro">
-        <h3>Português</h3>
-        <p>interpretação de texto</p>
-        <p>Leia, compreenda e intreperte.</p>
-        <span>5 Aulas</span>
-        <span></span>
-    <select id="matematica"></select>
-        <img src="img/logo-matematica.jpg" alt="calculadora">
-        <h3>Matemática</h3>
-        <p>Funções de 1 e 2 grau</p>
-        <p>Conceitos, gráficos e aplicações.</p>
-        <span>6 Aulas</span>
-        <span>intermediário</span>
-    <select id="ciencia"></select>
-        <img src="img/logo-ciencias.jpg" alt="folhas">
-        <h3>Ciências</h3>
-        <p>Ecossistemas e biodiversidade</p>
-        <p>Relações entre seres vivos e meio ambiente.</p>
-        <span></span>
-        <span></span>
-    <select id="historia"></select>
-        <img src="img/logo-historia.jpg" alt="">
-        <h3>História</h3>
-        <p>Brasil República</p>
-        <p>Da proclamação à redemocratização</p>
-        <span></span>
-        <span></span>
+        <section id="trilhas">
+            <h2>Minha Trilha</h2>
+            <p>Explore as matérias e encontre o que precisa.</p>
+            <button type="button" class="btn-pesquisa">Buscar aula ou assunto...</button>
+
+            <label for="op-disciplina"></label>
+            <select name="disciplina" id="op-disciplina">
+                <option value="" selected>Todas as disciplina</option>
+                <option value="op1">Português</option>
+                <option value="op2">Matemática</option>
+                <option value="op3">História</option>
+                <option value="op4">Ciências</option>
+            </select>
+
+            <label for="op-niveis"></label>  
+            <select name="niveis" id="op-niveis">
+                <option value="" selected>Todos os níveis</option>
+                <option value="basico">Básico</option>
+                <option value="intermediario">intermediário</option>
+                <option value="avancado">avançado</option>
+            </select>
+
+            <hr>
+
+            <select id="portugues"></select>
+            <img src="img/logo-portugues.jpg" alt="livro">
+            <h3>Português</h3>
+            <p>interpretação de texto</p>
+            <p>Leia, compreenda e intreperte.</p>
+            <span>5 Aulas</span>
+            <span></span>
+
+            <select id="matematica"></select>
+            <img src="img/logo-matematica.jpg" alt="calculadora">
+            <h3>Matemática</h3>
+            <p>Funções de 1 e 2 grau</p>
+            <p>Conceitos, gráficos e aplicações.</p>
+            <span>6 Aulas</span>
+            <span>intermediário</span>
+
+            <select id="ciencia"></select>
+            <img src="img/logo-ciencias.jpg" alt="folhas">
+            <h3>Ciências</h3>
+            <p>Ecossistemas e biodiversidade</p>
+            <p>Relações entre seres vivos e meio ambiente.</p>
+            <span></span>
+            <span></span>
+
+            <select id="historia"></select>
+            <img src="img/logo-historia.jpg" alt="">
+            <h3>História</h3>
+            <p>Brasil República</p>
+            <p>Da proclamação à redemocratização</p>
+            <span></span>
+            <span></span>
+        </section>
     </main>
+
+    <section class="content-box" id="quizzes">
+        <div class="quizzes">
+            <div class="topo-quiz">
+                <a href="#trilhas">Voltar</a>
+                <h2>Desafio de Matemática</h2>
+                <p>Resolva a questão e escolha a alternativa correta</p>
+            </div>
+
+            <form>
+                <div>
+                    <label for="progresso-quiz">3 de 10</label>
+                    <progress id="progresso-quiz" value="3" max="10">30%</progress>
+                </div>
+
+                <hr>  
+
+                <fieldset>
+                    <legend>1. Qual é o resultado de 2 + 3 × 4?</legend>
+                    <div>
+                        <label>
+                            <input type="radio" name="questao1" value="14" checked />
+                            <span>14</span>
+                        </label>
+                    </div>
+                    <div>
+                        <label>
+                            <input type="radio" name="questao1" value="20" />
+                            <span>20</span>
+                        </label>
+                    </div>
+                    <div>
+                        <label>
+                            <input type="radio" name="questao1" value="10" />
+                            <span>10</span>
+                        </label>
+                    </div>
+                    <div>
+                        <label>
+                            <input type="radio" name="questao1" value="12" />
+                            <span>12</span>
+                        </label>
+                    </div>
+                    <hr />
+                    <div>
+                        <span>?</span>
+                        <span>Lembre-se que a multiplicação tem propriedade sobre a adição.</span>
+                    </div>
+                </fieldset>
+
+                <div>
+                    <span></span>
+                    <br>
+                    <span><time>12:34</time> restantes</span>
+                </div>
+
+                <div>
+                    <button type="submit">Proxima pergunta</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
 </body>
 </html>
